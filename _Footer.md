@@ -1,0 +1,1 @@
+El presente trabajo fue programado por Steven Naranjo Mora, para el proyecto de Redes y comunicaciones de datos. Esa construido en dos partes, el cliente y el servidor (este repositorio). Utiliza la librería swing nativa de Java para el manejo de la interfaz gráfica. Ademas para el manejo de información, una conexión a las bases de datos, espefi 
